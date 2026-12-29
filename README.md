@@ -23,3 +23,22 @@
 
 - https://bygsystems.net/mrcrsc-lms/course/view.php?id=95
 - https://www.citiprogram.org/
+
+## Estructura del proyecto
+
+```
+├── configs/          # Configuración de experimentos
+├── data/             # Datos (ignorados por git)
+│   ├── raw/          # Originales, sin modificar
+│   ├── interim/      # Transformaciones intermedias
+│   └── processed/    # Listos para entrenar
+├── models/           # Modelos entrenados (ignorados por git)
+├── notebooks/        # Análisis exploratorio
+├── reports/figures/  # Resultados y gráficas
+├── src/
+│   ├── data/         # Carga y limpieza
+│   ├── features/     # Construcción de variables
+│   ├── models/       # Entrenamiento y predicción
+│   └── evaluation/   # Métricas y comparación
+└── tests/
+```
